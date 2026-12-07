@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="../UMS.BLLM/UMS.BLLM.csproj" />
+  <Project Path="../UMS.DAL2/UMS.DAL2.csproj" Id="0bf903ec-c20b-4e4c-946c-575073370cc8" />
   <Project Path="moraja3a.csproj" />
 </Solution>
